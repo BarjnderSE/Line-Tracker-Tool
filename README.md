@@ -2,8 +2,9 @@
 COMP 3110 Software Engineering project: line tracker across file versions, dataset evaluation, and bug-introducing change analysis.
 ## Team Members
 * **[Barjinder Singh]** — Student ID: 110213189
-* **[Navprince Singh]** — Student ID: `[ID]`
-* **[Teju Vallabhaneni]** — Student ID: `[ID]`
+* **[Navprince Singh]** — Student ID: 110210592
+* **[Teju Vallabhaneni]** — Student ID: 110126478
+<img width="1151" height="647" alt="image" src="https://github.com/user-attachments/assets/e5246ea9-0eb4-4742-bcf6-105cc339f765" />
 
 * ## Introduction
 This project introduces a line-tracking tool designed to trace code lines across different versions of a file. Alongside tracking line correspondence, the project evaluates mapping accuracy against a baseline and component variations, and explores historical commit attribution for potential bug-introducing changes.
